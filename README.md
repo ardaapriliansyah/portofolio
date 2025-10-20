@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arda Apriliansyah — Portfolio (Template)
 
 **Isi otomatis dibuat untuk:**
@@ -16,3 +17,6 @@
 3. Konfigurasi EmailJS di `src/App.jsx` (ganti service_id, template_id, public_key).
 4. Ganti README, package.json, dan konten sesuai kebutuhan.
 
+=======
+# portofolio
+>>>>>>> 158338eeab1f2265751a156e490d8fb993813aa0
